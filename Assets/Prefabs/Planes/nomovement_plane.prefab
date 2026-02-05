@@ -1,0 +1,217 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &8337498508110129993
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 7892973021315697351}
+  - component: {fileID: 3698767740233975337}
+  - component: {fileID: 699195657341676797}
+  - component: {fileID: 7374445098388126483}
+  - component: {fileID: 8089445103586315975}
+  - component: {fileID: 8044923869536380689}
+  m_Layer: 0
+  m_Name: nomovement_plane
+  m_TagString: Player
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &7892973021315697351
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8337498508110129993}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -0.68, y: 0.41, z: 0}
+  m_LocalScale: {x: 0.4, y: 0.4, z: 0.4}
+  m_ConstrainProportionsScale: 1
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!212 &3698767740233975337
+SpriteRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8337498508110129993}
+  m_Enabled: 1
+  m_CastShadows: 0
+  m_ReceiveShadows: 0
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 0
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: a97c105638bdf8b4a8650670310a4cd3, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 0
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 5
+  m_Sprite: {fileID: -5094825494851776947, guid: 359c952b3dbc7a24e8959008ceea4c39, type: 3}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_FlipX: 0
+  m_FlipY: 0
+  m_DrawMode: 0
+  m_Size: {x: 1, y: 1}
+  m_AdaptiveModeThreshold: 0.5
+  m_SpriteTileMode: 0
+  m_WasSpriteAssigned: 1
+  m_MaskInteraction: 0
+  m_SpriteSortPoint: 0
+--- !u!114 &699195657341676797
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8337498508110129993}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 14a435604e6d49543b6a5d143e9f9dff, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _config: {fileID: 11400000, guid: 517f36465ff94c74fa3aad48e72d8ce2, type: 2}
+--- !u!114 &7374445098388126483
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8337498508110129993}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 91009df51c4c4d64db66b302d2ae0cd7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  Profile: {fileID: 0}
+  SmokeSprites:
+  - {fileID: 3318713010202407378, guid: 3020a0f8f3510504695221ed7b733620, type: 3}
+  PuffPrefabOk: {fileID: 1103685732565908119, guid: e6be27b66fde6834c819668b17e21f20, type: 3}
+  UseRandomSpriteOnPrefabOk: 0
+  OverrideSortingOnPrefabOk: 0
+  UsePrefabForNormal: 0
+  NormalSmokeSprite: {fileID: 0}
+  EmitWhenFlying: 1
+  FlightSpeedThreshold: 0.5
+  UsePhysicsForPuffs: 1
+  PhysicsGravityScale: 0.2
+  PhysicsLinearDrag: 0.1
+  PhysicsAngularDrag: 0.05
+  InheritVelocityFactor: 0.5
+  SpawnOffsetLocalNormal: {x: 0.4, y: 0, z: 0}
+  PuffsPerSecondOk: 24
+  AlwaysEmitNormal: 1
+  EmitOkImmediatelyOnStart: 1
+  EmitOkStartGraceSeconds: 0.8
+  PuffLifetime: 0.35
+  StartScaleRange: {x: 0.145, y: 0.145}
+  EndScaleMultiplier: 0
+  StartAlpha: 0.805
+  EndAlpha: 0.181
+  InitialVelocity: {x: -5, y: 0.3}
+  VelocityJitter: 0.7
+  RandomStartRotation: 50
+  RotationSpeedRange: {x: -180, y: 180}
+  SortingLayerName: Default
+  SortingOrder: 4
+  ParentToPlane: 1
+  ScaleMultiplierRange: {x: 1, y: 1}
+  DynamicClimbScaling: 1
+  NotClimbingScaleMultiplier: 0.5
+  ClimbingScaleMultiplier: 1.2
+  ClimbVelocityForMax: 2
+  TintByHeat: 1
+  MaxDarken: 0.75
+--- !u!114 &8089445103586315975
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8337498508110129993}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f126461e42da13b4e87232bc85a194d5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  PlaneRb: {fileID: 0}
+  FirePuffPrefab: {fileID: 0}
+  FireSprite: {fileID: 8220490999307062374, guid: 740b479b184293f4384e97ec8ff7439f, type: 3}
+  OverheatDarkSmokeSprite: {fileID: 0}
+  OverheatDarkStartAlpha: 0.95
+  OverheatDarkEndAlpha: 0.1
+  SpawnOffsetLocal: {x: 0.35, y: 0, z: 0}
+  PuffsPerSecond: 24
+  ParentToPlane: 1
+  PuffLifetime: 0.35
+  StartScale: 0.16
+  EndScale: 0
+  StartAlpha: 0.705
+  EndAlpha: 0.179
+  InitialVelocity: {x: -0.4, y: 0.5}
+  VelocityJitter: 0.25
+  RandomStartRotation: 20
+  RotationSpeedRange: {x: -50, y: 50}
+  SortingLayerName: Default
+  SortingOrder: 6
+  UsePhysicsForPuffs: 1
+  PhysicsGravityScale: 0.15
+  PhysicsLinearDrag: 0.05
+  PhysicsAngularDrag: 0.05
+--- !u!114 &8044923869536380689
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8337498508110129993}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9c2f1110d77b2364cadba22ad11edd22, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  EngineLoop: {fileID: 8300000, guid: b2d219c6a62b2754bae558c573569ee5, type: 3}
+  PlaneHit: {fileID: 8300000, guid: f9517356afb533a41b9e7cb6f155031e, type: 3}
+  GameOverClip: {fileID: 8300000, guid: 8c7fe522d4e05314ebafaf65ae33167a, type: 3}
+  MinPitch: 0.9
+  MaxPitch: 1.4
+  MinVol: 0.2
+  MaxVol: 0.9
+  LerpSpeed: 8
+  UseClimbInfluence: 1
+  ClimbSpeedForMaxBoost: 6
+  ClimbPitchBoostMax: 0.25
+  ClimbVolBoostMax: 0.15

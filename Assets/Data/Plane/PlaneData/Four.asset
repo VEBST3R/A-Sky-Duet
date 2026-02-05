@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fbe421c7673439c4d88fb950c6999ca5, type: 3}
+  m_Name: Four
+  m_EditorClassIdentifier: 
+  Mass: 1
+  GravityScale: 1
+  LinearDrag: 0.12
+  AngularDrag: 1.6
+  CenterOfMass: {x: 0.25, y: -0.05}
+  Collider: 1
+  CircleRadius: 0.28
+  CircleOffset: {x: 0, y: -0.02}
+  SpeedMultiplier: 1.25
+  FlapImpulse: 4.74
+  HoldThrust: 23
+  MaxUpAngle: 36.9
+  MaxDownAngle: -50
+  RotateUpDuration: 0.69
+  RotateDownDuration: 0.4
+  MaxVerticalSpeed: 10
+  FreezeXPosition: 1
+  PitchAccel: 6
+  HeatThrustMinMultiplier: 0.5
+  HeatGainPerSecond: 1.15
+  CoolPerSecond: 0.8
+  OverheatLockSeconds: 0.5
+  OverheatSeizeHoldSeconds: 0.7

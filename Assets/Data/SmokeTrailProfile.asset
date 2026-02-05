@@ -1,0 +1,51 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 79f659bea68d5e243b4f075a1ee08502, type: 3}
+  m_Name: SmokeTrailProfile
+  m_EditorClassIdentifier: 
+  SmokeSprites:
+  - {fileID: 3318713010202407378, guid: 3020a0f8f3510504695221ed7b733620, type: 3}
+  PuffPrefab: {fileID: 1103685732565908119, guid: e6be27b66fde6834c819668b17e21f20, type: 3}
+  UseRandomSpriteOnPrefab: 0
+  OverrideSortingOnPrefab: 0
+  UsePrefab: 0
+  SpriteNormal: {fileID: 3318713010202407378, guid: 3020a0f8f3510504695221ed7b733620, type: 3}
+  SpawnOffsetLocal: {x: -0.7, y: 0, z: 0}
+  PuffsPerSecond: 16
+  AlwaysEmit: 1
+  MotionGateEnabled: 1
+  MotionSpeedThreshold: 0.05
+  UsePhysicsForPuffs: 1
+  PhysicsGravityScale: 0.2
+  PhysicsLinearDrag: 0.1
+  PhysicsAngularDrag: 0.05
+  InheritVelocityFactor: 0.35
+  PuffLifetime: 0.35
+  StartScaleRange: {x: 0.33, y: 0.33}
+  EndScaleMultiplier: 0.5
+  ScaleMultiplierRange: {x: 1, y: 1}
+  StartAlpha: 0.921
+  EndAlpha: 0.227
+  InitialVelocity: {x: -0.5, y: 0.5}
+  VelocityJitter: 0.35
+  RandomStartRotation: 50
+  RotationSpeedRange: {x: -180, y: 180}
+  SortingLayerName: Default
+  SortingOrder: 4
+  ParentToEmitter: 1
+  DirectionModeSetting: 0
+  DynamicClimbScaling: 1
+  NotClimbingScaleMultiplier: 0.9
+  ClimbingScaleMultiplier: 1.1
+  ClimbVelocityForMax: 2
+  TintByHeat: 1
+  MaxDarken: 0.657

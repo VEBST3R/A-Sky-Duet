@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bf235a3cb960a11448235ce53d80b7eb, type: 3}
+  m_Name: 4
+  m_EditorClassIdentifier: 
+  PlaneID: Fast_plane
+  DisplayName: Plane
+  Description: "\u0430\u043F\u043C\u0438\u043A\u0430\u0438\u043A\u0435"
+  ShopSprite: {fileID: -1802830590519159087, guid: 1d83d245b254fdc43a708103f3599ed7, type: 3}
+  PlanePrefab: {fileID: 8337498508110129993, guid: 0bfc3578f119af74f80f63d934b0d318, type: 3}
+  Price: 4000
+  IsDefault: 0
+  SpeedStat: 50
+  OverheatStat: 50
+  DurabilityStat: 50
+  PlaneConfig: {fileID: 11400000, guid: a421ce07f5d76ea4daf14dc73c9dcb87, type: 2}
